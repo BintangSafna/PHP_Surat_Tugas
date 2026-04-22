@@ -1,0 +1,19 @@
+<script>
+fetch("http://localhost/surat-tugas-backend/public/generate-surat.php", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    nomor_surat: "001/ST/2025",
+    tanggal_surat: "15 Desember 2025",
+    nama_pengirim: "Bintang Safna",
+    jabatan_pengirim: "Kepala PPSDM",
+    peserta: [
+      { nama: "Andi", nip: "123", jabatan: "Analis" }
+    ]
+  })
+})
+.then(res => res.json())
+.then(console.log);
+</script>

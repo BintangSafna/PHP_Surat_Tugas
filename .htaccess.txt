@@ -1,0 +1,6 @@
+# Cegah akses folder sensitif
+RedirectMatch 403 ^/(src|config)/
+
+# CORS (Android)
+Header always set Access-Control-Allow-Origin "*"
+Header always set Access-Control-Allow-Headers "Authorization, Content-Type"
